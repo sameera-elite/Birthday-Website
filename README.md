@@ -38,3 +38,21 @@ Birthday-Website/
     ├── genius.gif      # Gift reveal 3
     ├── badass.gif      # Gift reveal 4
     └── movie.webp      # Gift reveal 5
+
+💡 What I Learned
+Why replacing standard <img> tags with styled <div> containers gives far more control for background swaps and interactive :hover effects.
+
+How diagonal linear-gradient(135deg, ...) angles and complementary color codes create visual depth.
+
+Making fixed layouts mobile-friendly using width: 90% combined with max-width.
+
+Working with modern .webp images and animated .webp files in web projects.
+
+👩🏽‍💻 Author
+Sameera Mujib
+
+GitHub: @sameera-elite
+
+Part of the #BuildBeforeYouPrompt challenge — mastering HTML, CSS, and JavaScript fundamentals by hand before relying on AI.
+
+Made with love for my little brother ❤️
