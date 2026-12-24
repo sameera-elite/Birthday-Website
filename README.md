@@ -1,5 +1,7 @@
 # 🎉 Aasim's Birthday Website
 
+**Live Demo:** **https://aasim-birthday.netlify.app/**
+
 A personalized, interactive birthday gift website hand-coded from scratch as part of my **Build Before You Prompt** web development challenge. 
 
 Built as a surprise for my little brother Aasim (turning 13!), this project transforms a static HTML & CSS layout into a vibrant, interactive celebration page with surprise hover-reveal GIFs.
@@ -48,11 +50,12 @@ Making fixed layouts mobile-friendly using width: 90% combined with max-width.
 
 Working with modern .webp images and animated .webp files in web projects.
 
-👩🏽‍💻 Author
-Sameera Mujib
+## 👩🏽‍💻 Author
 
-GitHub: @sameera-elite
-
-Part of the #BuildBeforeYouPrompt challenge — mastering HTML, CSS, and JavaScript fundamentals by hand before relying on AI.
+**Sameera Mujib**
+- GitHub: [@sameera-elite](https://github.com/sameera-elite)
+- LinkedIn: [Samira M](https://www.linkedin.com/in/sameera-m-7ab2bb403/)
+- Part of the **#BuildBeforeYouPrompt** challenge — mastering HTML, CSS, and JavaScript fundamentals by hand before relying on AI.
 
 Made with love for my little brother ❤️
+
